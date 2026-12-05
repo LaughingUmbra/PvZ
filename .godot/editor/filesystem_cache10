@@ -1,0 +1,10 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796469925
+main.gd::GDScript::5484162481706097856::1796469845::0::1::::<>Node2D<><>0<>0<><>::
+Main.tscn::PackedScene::-1::1796469845::0::1::::<><><>0<>0<><>::res://main.gd<>res://Plant.tscn<>res://Zombie.tscn
+pea.gd::GDScript::4059318885081798406::1796469845::0::1::::<>Area2D<><>0<>0<><>::
+Pea.tscn::PackedScene::-1::1796469845::0::1::::<><><>0<>0<><>::res://pea.gd
+plant.gd::GDScript::6752343619043094378::1796469845::0::1::::<>Area2D<><>0<>0<><>::
+Plant.tscn::PackedScene::-1::1796469845::0::1::::<><><>0<>0<><>::res://plant.gd<>res://Pea.tscn
+zombie.gd::GDScript::554903558725202525::1796469845::0::1::::<>Area2D<><>0<>0<><>::
+Zombie.tscn::PackedScene::-1::1796469845::0::1::::<><><>0<>0<><>::res://zombie.gd

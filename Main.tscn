@@ -1,0 +1,10 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://Plant.tscn" id="2_plant"]
+[ext_resource type="PackedScene" path="res://Zombie.tscn" id="3_zombie"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+plant_scene = ExtResource("2_plant")
+zombie_scene = ExtResource("3_zombie")
